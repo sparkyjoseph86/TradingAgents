@@ -1,0 +1,13 @@
+# Gitleaks configuration for TradingAgents.
+# Extends the default rule set. Add allowlists only for verified false positives.
+
+title = "TradingAgents"
+
+[extend]
+useDefault = true
+
+# Example allowlist shape (unused — initial scan found 0 leaks / 0 false positives):
+# [[allowlists]]
+# description = "Describe why this is safe"
+# paths = ['''path/to/file''']
+# regexes = ['''^clearly-not-a-secret$''']
